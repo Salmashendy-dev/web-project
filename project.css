@@ -1,0 +1,156 @@
+header{
+    background-color: rgb(255, 190, 226);
+    padding: 15px 0px;
+    text-align: center;
+    
+}
+.infobar nav ul li{
+     list-style: none;
+    margin: 0px 15px;
+    display:inline;
+    font-size: 22px;
+}
+.infobar nav ul li a{
+    text-decoration: none;
+    color: rgb(228, 25, 86);
+    font-weight: bold;
+    
+}
+.sec1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color:rgb(255, 190, 226);
+}  
+.sec1-content {
+    color:rgb(228, 25, 86);
+    font-size: 20px;
+    padding-bottom:60px;
+
+}
+.sec1-content h1{
+    font-size: 60px;
+    font-style: italic;
+}
+.sec1-content p{
+    color: black;
+
+}
+.sec1-content button{
+    background-color: rgb(228, 25, 86);
+    color: rgb(249, 252, 255);
+    border: none;
+    padding: 10px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+.sec1 img{
+    width: 370px;
+  
+}
+.products-list{
+    padding:40px 0px;
+    background-color: rgb(253, 232, 238); 
+
+}
+.products-list h1{
+    text-align: center;
+    font-size: 40px;
+    color: rgb(228, 25, 86); 
+    
+
+}
+.products{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+.donuts{
+    background-color: pink;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+.donuts img{
+    width:320px;
+}
+.donuts button{
+    background-color:  rgb(228, 25, 86); 
+    color: beige;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    
+}
+.build{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 55px;
+    background-color:  rgb(247, 186, 204); 
+
+}
+.build-form h2{
+    color:  rgb(228, 25, 86); 
+    font-size: 45px;
+    margin-bottom: 20px;
+    text-align: center;
+    
+}
+.build-form select{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background-color:rgb(228, 25, 86);  
+    color: white;
+    font-weight:bold;
+    text-align: center;
+}
+.build img{
+    width: 320px;
+}
+
+
+footer {
+    margin-top: auto;
+    background-color:  rgb(228, 25, 86);
+    color:  rgb(255, 243, 247);
+    padding: 20px;
+    text-align: center;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    background-color: rgb(255, 250, 252);
+    color:rgb(228, 25, 86);
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+#message {
+    margin-top: 10px;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
